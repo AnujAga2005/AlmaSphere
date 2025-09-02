@@ -60,20 +60,23 @@ export default function Donations() {
         <h4 class="fw-bold text-primary">AlmaSphere</h4>
       </div>
       <nav class="px-3">
-        <a href="/" class="mb-2">
-          <i className="bi bi-house-door me-2"></i> Home
+        <a href="/dashboard" class="active mb-2">
+          <i class="bi bi-house-door me-2"></i> Home
         </a>
-        <a href="#" class="mb-2">
-          <i className="bi bi-search me-2"></i> Directory
+        <a href="/directory" class="mb-2">
+          <i class="bi bi-search me-2"></i> Directory
         </a>
         <a href="/events" class="mb-2">
-          <i className="bi bi-calendar-event me-2"></i> Events
+          <i class="bi bi-calendar-event me-2"></i> Events
         </a>
         <a href="/mentorship" class="mb-2">
-          <i className="bi bi-people me-2"></i> Mentorship
+          <i class="bi bi-people me-2"></i> Mentorship
         </a>
-        <a href="/donations" className="active">
-          <i className="bi bi-cash me-2"></i> Donations
+        <a href="/donations" class="mb-2">
+          <i class="bi bi-cash me-2"></i> Donations
+        </a>
+        <a href="/admin-portal">
+          <i class="bi bi-person-workspace me-2"></i> Admin Portal
         </a>
       </nav>
     </aside>

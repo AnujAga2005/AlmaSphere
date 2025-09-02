@@ -12,7 +12,7 @@ export default function DashBoardComp() {
         <a href="/dashboard" class="active mb-2">
           <i class="bi bi-house-door me-2"></i> Home
         </a>
-        <a href="#" class="mb-2">
+        <a href="/directory" class="mb-2">
           <i class="bi bi-search me-2"></i> Directory
         </a>
         <a href="/events" class="mb-2">
@@ -21,8 +21,11 @@ export default function DashBoardComp() {
         <a href="/mentorship" class="mb-2">
           <i class="bi bi-people me-2"></i> Mentorship
         </a>
-        <a href="/donations">
+        <a href="/donations" class="mb-2">
           <i class="bi bi-cash me-2"></i> Donations
+        </a>
+        <a href="/admin-portal">
+          <i class="bi bi-person-workspace me-2"></i> Admin Portal
         </a>
       </nav>
     </aside>

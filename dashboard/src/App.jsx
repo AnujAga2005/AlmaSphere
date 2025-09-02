@@ -7,6 +7,7 @@ import Events from "./pages/Events.jsx";
 import Directory from "./pages/Directory.jsx";
 import Mentorship from "./pages/Mentorship.jsx";
 import HomePage from './pages/homePage/HomePage.jsx';
+import AdminPortal from './components/AdminPortal.jsx';
 function App() {
 
 
@@ -19,6 +20,7 @@ function App() {
         <Route path="/events" element={<Events />} />
         <Route path="/directory" element={<Directory />} />
         <Route path="/mentorship" element={<Mentorship />} />
+        <Route path="/admin-portal" element={<AdminPortal />} />
       </Routes>
     </Router>
   )
