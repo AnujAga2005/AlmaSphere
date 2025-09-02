@@ -151,7 +151,7 @@ export default function AdminPortal() {
         <h4 class="fw-bold text-primary">AlmaSphere</h4>
       </div>
       <nav class="px-3">
-        <a href="/dashboard" class="active mb-2">
+        <a href="/dashboard" class="mb-2">
           <i class="bi bi-house-door me-2"></i> Home
         </a>
         <a href="/directory" class="mb-2">
@@ -166,7 +166,7 @@ export default function AdminPortal() {
         <a href="/donations" class="mb-2">
           <i class="bi bi-cash me-2"></i> Donations
         </a>
-        <a href="/admin-portal">
+        <a href="/admin-portal" class="active">
           <i class="bi bi-person-workspace me-2"></i> Admin Portal
         </a>
       </nav>
